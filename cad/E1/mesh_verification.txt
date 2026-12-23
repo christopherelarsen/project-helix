@@ -1,0 +1,3 @@
+E1_left.stl bbox mm [148.695 155.46   35.   ] mm3 39778.26 faces 4528 edges nonmanifold 0 inconsistent winding 0 zero area 0 components 1
+E1_right.stl bbox mm [148.695 155.46   35.   ] mm3 39779.14 faces 4528 edges nonmanifold 0 inconsistent winding 0 zero area 0 components 1
+E1_sleeve.stl bbox mm [136.983 147.135  48.   ] mm3 25837.67 faces 5848 edges nonmanifold 0 inconsistent winding 0 zero area 0 components 1
