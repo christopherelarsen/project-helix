@@ -1,0 +1,16 @@
+name: Geometry verification
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install CAD and numerical dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y openscad python3-numpy
+      - name: Check CAD and meshes
+        run: /usr/bin/python3 tests/test_profiles.py
