@@ -8,6 +8,13 @@ Revision D1 is the chosen dimensional prototype: a 190.5 mm chord, 6.35 mm rib d
 
 ![Rib comparison](models/comparison.png)
 
+## Printed shell revisions
+
+- **[E0 — modular printed shell](cad/helix_modular.md)** · [OpenSCAD](cad/helix_modular.scad) · [first-print package](models/E0_first_print.zip). Preserved unchanged as the preceding design.
+- **[E1 — experimental PETG snap-registration coupons](cad/E1/README.md)** · [exploded CAD drawing](cad/E1/Helix_E1_exploded_view.png) · [editable OpenSCAD](cad/E1/Helix_E1_snap_coupon.scad) · [complete coupon ZIP](cad/E1/Helix_E1_PETG_snap_coupons.zip).
+
+E1 is a static bench-fit experiment, not a structural replacement for E0. The four tabs are intended to hold the seam closed during adhesive cure; audible engagement, residual strain, actual fit, glue retention, outdoor durability, fatigue and load capacity have not been physically validated. The three supplied STL meshes passed topology checks; the supplied seated interference model reports no nominal overlap. Neither proves safe assembly or strength. Do not install, spin or expose the coupons to wind.
+
 ## Reproducible geometry checks
 
 Open the source in OpenSCAD or install OpenSCAD and Python 3 with NumPy. Run:
