@@ -7,8 +7,9 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
-SRC=Path("e1_view_input/unpacked")
-DST=Path("e1_render")
+HERE=Path(__file__).resolve().parent
+SRC=HERE if (HERE/"E1_sleeve.stl").exists() else Path("e1_view_input/unpacked")
+DST=HERE
 R=436.521; H=914.4*(1+5**.5)/2
 def rot_xy(p,angle):
     c,s=np.cos(np.deg2rad(angle)),np.sin(np.deg2rad(angle))
