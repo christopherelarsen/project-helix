@@ -1,0 +1,7 @@
+ECHO: blade_height = 1479.53, section_height = 184.941, midchord_radius = 436.521, outer_diameter = 914.4, segment_sweep = 15
+Geometries in cache: 168
+Geometry cache size in bytes: 1157376
+CGAL Polyhedrons in cache: 44
+CGAL cache size in bytes: 73462768
+Total rendering time: 0:00:29.669
+Current top level object is empty.
